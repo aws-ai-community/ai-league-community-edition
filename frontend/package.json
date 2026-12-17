@@ -13,23 +13,23 @@
     "@cloudscape-design/component-toolkit": "^1.0.0-beta.184",
     "@cloudscape-design/components": "3.0.1347",
     "@cloudscape-design/global-styles": "^1.0.66",
-    "amazon-cognito-identity-js": "6.3.20",
+    "amazon-cognito-identity-js": "6.3.22",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "react-router": "^8.3.0"
+    "react-router": "^8.5.1"
   },
   "devDependencies": {
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/react": "^16.3.2",
     "@testing-library/user-event": "^14.6.7",
-    "@types/estree": "1.0.9",
-    "@types/react": "19.2.18",
     "@types/react-dom": "19.3.0",
+    "@types/estree": "1.0.10",
+    "@types/react": "19.3.0",
     "@vitejs/plugin-react": "6.1.0",
     "fast-check": "^4.9.0",
     "jsdom": "^30.0.1",
-    "vite": "8.3.0",
+    "vite": "8.3.7",
     "typescript": "7.0.2",
-    "vitest": "^5.0.0"
+    "vitest": "^5.0.5"
   }
 }
